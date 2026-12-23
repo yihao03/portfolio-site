@@ -16,13 +16,13 @@ interface Course {
 
 const groups: { id: string; title: string; courses: Course[] }[] = [
   {
-    title: "Currently taking",
+    title: "Systems & Security",
     courses: [
-      { code: "CS3235", name: "Computer Security", status: "In progress" },
+      { code: "CS3235", name: "Computer Security", grade: "A+" },
       {
         code: "CS3210",
         name: "Parallel Computing",
-        status: "In progress",
+        grade: "A+",
         projectLinks: [
           {
             label: "2D particle collision simulator",
@@ -31,37 +31,6 @@ const groups: { id: string; title: string; courses: Course[] }[] = [
           { label: "CUDA ray tracing", href: "/projects#cuda-ray-tracing" },
         ],
       },
-      {
-        code: "CS3216",
-        name: "Software Product Engineering for Digital Markets",
-        status: "In progress",
-        projectLinks: [
-          { label: "Pocket Adventures", href: "/projects#pocket-adventures" },
-          { label: "Dueet", href: "/projects#dueet" },
-        ],
-      },
-      {
-        code: "CS3219",
-        name: "Software Design and Architecture",
-        status: "In progress",
-        link: "/projects#friend-on-campus",
-        linkLabel: "Friend on Campus",
-      },
-      {
-        code: "IT2900",
-        name: "Technical Management and Leadership",
-        status: "In progress",
-      },
-      {
-        code: "NHS2108",
-        name: "Morality: Fact or Fiction",
-        status: "In progress",
-      },
-    ],
-  },
-  {
-    title: "Systems & Security",
-    courses: [
       {
         code: "CS2106",
         name: "Introduction to Operating Systems",
@@ -89,6 +58,25 @@ const groups: { id: string; title: string; courses: Course[] }[] = [
   {
     title: "Software & Applied Projects",
     courses: [
+      {
+        code: "CS3216",
+        name: "Software Product Engineering for Digital Markets",
+        grade: "A+",
+        projectLinks: [
+          { label: "Pocket Adventures", href: "/projects#pocket-adventures" },
+          { label: "Dueet", href: "/projects#dueet" },
+        ],
+      },
+      {
+        code: "CS3219",
+        name: "Software Design and Architecture",
+        link: "/projects#friend-on-campus",
+        linkLabel: "Friend on Campus",
+      },
+      {
+        code: "IT2900",
+        name: "Technical Management and Leadership",
+      },
       { code: "CP3108A", name: "Independent Work" },
       {
         code: "NEP3001",
@@ -179,6 +167,10 @@ const groups: { id: string; title: string; courses: Course[] }[] = [
   {
     title: "Humanities & Society",
     courses: [
+      {
+        code: "NHS2108",
+        name: "Morality: Fact or Fiction",
+      },
       {
         code: "NGN2001G",
         name: "Global Narratives",
